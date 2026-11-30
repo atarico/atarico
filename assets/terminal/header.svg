@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" width="840" height="336" role="img" aria-labelledby="t d">
+  <title id="t">Agustín Tarico — Full Stack Developer from Argentina</title>
+  <desc id="d">A terminal session. whoami prints Agustín Tarico, Full Stack Developer, Argentina. now.md lists: building portfolio-agent, an LLM agent over my GitHub via MCP; merged gentle-ai #101 in Go; learning Go and software architecture; testing with Vitest, Jest and Testing Library.</desc>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:14px;fill:#c9d1d9}
+    .dim{fill:#8b949e}.g{fill:#3fb950}.b{fill:#58a6ff}.p{fill:#bc8cff}.o{fill:#ffa657}.r{fill:#ff7b72}.w{fill:#f0f6fc}
+    .name{font-size:22px;font-weight:700;fill:#f0f6fc}
+    .out{animation:on .25s ease-out both}
+    .cover{transform:translateX(110px);animation:type .7s steps(8,end) both}
+    .c1{animation-delay:.5s}.c2{animation-delay:2.2s;animation-duration:.9s;animation-timing-function:steps(10,end)}
+    .o1{animation-delay:1.4s}.o2{animation-delay:1.6s}
+    .p2{animation-delay:2s}
+    .o3{animation-delay:3.3s}.o4{animation-delay:3.5s}.o5{animation-delay:3.7s}.o6{animation-delay:3.9s}
+    .p3{animation-delay:4.4s}
+    .cur{animation:blink 1.1s steps(1,end) infinite}
+    @keyframes on{from{opacity:0}}
+    @keyframes type{from{transform:translateX(0)}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.out,.cover,.cur{animation:none}}
+  </style>
+  <rect x="1" y="1" width="838" height="334" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M2 13a11 11 0 0 1 11-11h814a11 11 0 0 1 11 11v27H2z" fill="#161b22"/>
+  <line x1="2" y1="40" x2="838" y2="40" stroke="#30363d"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+  <text x="420" y="26" text-anchor="middle" class="dim" font-size="13">atarico@github: ~</text>
+
+  <!-- $ whoami -->
+  <text x="28" y="76"><tspan class="g">$</tspan><tspan x="46">whoami</tspan></text>
+  <rect class="cover c1" x="44" y="60" width="110" height="22" fill="#0d1117"/>
+  <text x="28" y="110" class="name out o1">Agustín Tarico</text>
+  <text x="28" y="134" class="out o2"><tspan class="b">Full Stack Developer</tspan><tspan class="dim"> · Argentina · web, mobile &amp; desktop</tspan></text>
+
+  <!-- $ cat now.md -->
+  <g class="out p2"><text x="28" y="174"><tspan class="g">$</tspan><tspan x="46">cat now.md</tspan></text></g>
+  <rect class="cover c2" x="44" y="158" width="110" height="22" fill="#0d1117"/>
+  <text y="204" class="out o3"><tspan x="28" class="p">building</tspan><tspan x="118">portfolio-agent — an LLM agent over my GitHub, via MCP</tspan></text>
+  <text y="228" class="out o4"><tspan x="28" class="g">merged</tspan><tspan x="118">gentle-ai #101 (Go) — PowerShell shim for GGA on Windows</tspan></text>
+  <text y="252" class="out o5"><tspan x="28" class="o">learning</tspan><tspan x="118">Go &amp; software architecture</tspan></text>
+  <text y="276" class="out o6"><tspan x="28" class="r">testing</tspan><tspan x="118">Vitest, Jest &amp; Testing Library, on everything I ship</tspan></text>
+
+  <g class="out p3"><text x="28" y="312" class="g">$</text><rect class="cur" x="46" y="299" width="9" height="17" fill="#c9d1d9"/></g>
+</svg>

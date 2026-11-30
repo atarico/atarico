@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 56" width="840" height="56" role="img" aria-label="echo let's build something, piped to mail atarico23@gmail.com">
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:14px;fill:#c9d1d9}
+    .g{fill:#3fb950}.b{fill:#58a6ff}.o{fill:#ffa657}.dim{fill:#8b949e}
+    .cur{animation:blink 1.1s steps(1,end) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.cur{animation:none}}
+  </style>
+  <rect x="1" y="1" width="838" height="54" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="33" textLength="479" lengthAdjust="spacing"><tspan class="g">$</tspan> echo <tspan class="o">"let's build something"</tspan><tspan class="dim"> | </tspan>mail <tspan class="b">atarico23@gmail.com</tspan></text>
+  <rect class="cur" x="514" y="20" width="9" height="17" fill="#c9d1d9"/>
+</svg>
